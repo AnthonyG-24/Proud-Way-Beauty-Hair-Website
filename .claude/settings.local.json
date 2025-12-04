@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.styleseat.com)",
+      "Bash(move \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\header.css\" \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\header\\header.css\")",
+      "Bash(move \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\hero.css\" \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\hero\\hero.css\")",
+      "Bash(move:*)",
+      "Bash(move \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\top-services.css\" \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\top-services\\top-services.css\")",
+      "Bash(move \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\services.css\" \"C:\\Users\\terig\\OneDrive\\Documents\\VScode Stuff\\dajanay-hair-website\\css\\services\\services.css\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
